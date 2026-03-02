@@ -61,10 +61,10 @@ Exploração inicial. Distribuição dos sinistros por estado, tipo e dia da sem
 Análise da variação dos sinistros entre 2021 e 2025, com foco em tendências anuais, sazonalidade e comparações regionais. Aplicação de princípios de *storytelling* com dados segundo a Cole Nussbaumer Knaflic.
 
 **Principais achados:**
-- Sinistros reduziram 1,4% entre 2021 e 2024
+- Sinistros cresceram 13,3% entre 2021 e 2024
 - Julho, outubro e dezembro concentram os maiores volumes
 - RJ cresceu 25,8% enquanto SC reduziu 6,3% (vs. 2021)
-- Taxa de mortalidade caiu de 8,21% para 6,87%
+- Taxa de mortalidade caiu de 3,36% para 3,24% (−3,6%)
 
 ### Capítulo 3 — Severidade e Perfil de Risco
 Análises de severidade utilizando a camada Gold. Identifica quais tipos de acidente, condições climáticas e traçados de via concentram maior proporção de mortes.
