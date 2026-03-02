@@ -1,6 +1,6 @@
 # Sinistros de Trânsito no Brasil (2021–2025)
 
-Análise de sinistros registrados nas rodovias federais brasileiras utilizando **Azure Databricks** e **Arquitetura Medallion**.
+Análise de sinistros registrados nas rodovias federais brasileiras utilizando **Databricks** e **Arquitetura Medallion**.
 
 ---
 
@@ -37,17 +37,18 @@ PRF            Delta Lake          Enriquecimento       Capítulo 3
 
 ```
 ├── data/
-│   └── README.md                         # Instruções para download dos CSVs (não versionados)
+│   └── README.md                                  # Instruções para download dos CSVs
 │
 └── sinistros_transito/
-    ├── 01_ingestao_bronze.py               # Consolida 5 CSVs → Bronze (Delta Lake)
-    ├── 02_analise_qualidade_bronze.ipynb   # Validação de integridade dos dados
-    ├── 03_transformacao_silver.ipynb       # Tipagem, derivação de colunas → Silver
+    ├── 01_ingestao_bronze.py                      # Consolida 5 CSVs → Bronze (Delta Lake)
+    ├── 02_analise_qualidade_bronze.ipynb          # Validação de integridade dos dados
+    ├── 03_transformacao_silver.ipynb              # Tipagem, derivação de colunas → Silver
     │
-    ├── 04_capitulo2_evolucao_temporal.ipynb  # Cap 2: evolução anual, sazonalidade, estados, mortalidade
+    ├── 04_capitulo1_analise_exploratoria.ipynb    # Cap 1: distribuição por estado, tipo e dia
+    ├── 05_capitulo2_evolucao_temporal.ipynb       # Cap 2: evolução anual, sazonalidade, estados, mortalidade
     │
-    ├── 05_agregacoes_gold.ipynb              # Cria as 4 tabelas Gold
-    └── 06_capitulo3_severidade.ipynb         # Cap 3: tipos, clima, pista e combinações de risco
+    ├── 06_agregacoes_gold.ipynb                   # Cria as 4 tabelas Gold
+    └── 07_capitulo3_severidade.ipynb              # Cap 3: tipos, clima, pista e combinações de risco
 ```
 ---
 
@@ -80,8 +81,8 @@ Análises de severidade utilizando a camada Gold. Identifica quais tipos de acid
 
 | Tecnologia | Uso |
 |---|---|
-| Azure Databricks | Processamento e orquestração |
-| Delta Lake (ADLS Gen2) | Armazenamento em camadas |
+| Databricks Community Edition | Processamento e orquestração |
+| Delta Lake (DBFS) | Armazenamento em camadas |
 | PySpark + Spark SQL | Transformações e queries |
 | Matplotlib | Visualizações |
 | Arquitetura Medallion | Organização Bronze / Silver / Gold |
