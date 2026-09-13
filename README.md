@@ -1,4 +1,4 @@
-# Sinistros de Trânsito no Brasil (2021–2025)
+# Sinistros de Trânsito no Brasil (2021-2025)
 
 Análise de sinistros registrados nas rodovias federais brasileiras utilizando **Databricks** e **Arquitetura Medallion**.
 
