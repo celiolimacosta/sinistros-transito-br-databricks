@@ -54,10 +54,10 @@ PRF            Delta Lake          Enriquecimento       Capítulo 3
 
 ## Capítulos
 
-### Capítulo 1 — Visão Geral
+### Capítulo 1 - Visão Geral
 Exploração inicial. Distribuição dos sinistros por estado, tipo e dia da semana.
 
-### Capítulo 2 — Evolução Temporal
+### Capítulo 2 - Evolução Temporal
 Análise da variação dos sinistros entre 2021 e 2025, com foco em tendências anuais, sazonalidade e comparações regionais. Aplicação de princípios de *storytelling* com dados segundo a Cole Nussbaumer Knaflic.
 
 **Principais achados:**
@@ -66,7 +66,7 @@ Análise da variação dos sinistros entre 2021 e 2025, com foco em tendências 
 - RJ cresceu 25,8% enquanto SC reduziu 6,3% (vs. 2021)
 - Taxa de mortalidade caiu de 3,36% para 3,24% (−3,6%)
 
-### Capítulo 3 — Severidade e Perfil de Risco
+### Capítulo 3 - Severidade e Perfil de Risco
 Análises de severidade utilizando a camada Gold. Identifica quais tipos de acidente, condições climáticas e traçados de via concentram maior proporção de mortes.
 
 **Principais achados:**
